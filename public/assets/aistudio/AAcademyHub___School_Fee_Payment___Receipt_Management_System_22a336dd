@@ -1,0 +1,3637 @@
+﻿AAcademyHub – School Fee Payment & Receipt Management System
+Fees & Finance Dashboard from the GLearn School Management SaaS by Deluwar Rahi on Dribbble
+Waresoft | Éditeur logiciel & développement SaaS sur mesure
+14 Free School Fee Receipt Templates (Word | PDF)
+13
+Product Requirements Document · Version 1.0
+Project Information
+	Details
+	Project Name
+	AcademyHub
+	Project Type
+	School Fee Payment & Receipt Records
+	Development Platform
+	Google AI Studio
+	Backend
+	Supabase
+	Database
+	PostgreSQL (Supabase)
+	Target Users
+	Private schools, tutorial centres and training institutes
+	Application Type
+	Responsive Web Application
+	Currency
+	Nigerian Naira (₦)
+	Deployment
+	Vercel, Netlify or Google AI Studio
+	Project Status
+	Planning
+	Version
+	1.0
+	1. Executive Summary
+AcademyHub is a web-based school fee payment and receipt management application designed to help private schools, tutorial centres, and training institutes manage students' financial records efficiently.
+Many small educational institutions still rely on notebooks, handwritten receipts, spreadsheets, and manual calculations to track school fee payments. These methods can lead to missing records, incorrect balances, duplicate receipts, and difficulties identifying students who have not completed their payments.
+AcademyHub will provide a centralised digital platform where school administrators can:
+* Register students and assign them to classes.
+* Set school fees for each class.
+* Record full and partial payments.
+* Automatically calculate outstanding balances.
+* Generate unique, printable payment receipts.
+* Monitor total payments and outstanding fees.
+* Search and manage student payment records.
+The primary goal is to build a practical, affordable, mobile-friendly application that solves real financial record-keeping problems for educational institutions.
+2. Problem Statement
+Many private schools and training institutes experience the following challenges:
+* Loss of handwritten payment records.
+* Difficulty tracking students who have paid their fees.
+* Incorrect calculation of outstanding balances.
+* Difficulty retrieving previous payment receipts.
+* Time-consuming financial reconciliation.
+* Duplicate or inconsistent receipt numbers.
+* Limited visibility into total school fee revenue.
+* Poor record organisation across classes and academic sessions.
+* Difficulty managing instalment payments.
+AcademyHub will address these challenges by automating fee calculations, centralising payment records, and generating standardised receipts.
+3. Product Vision
+To become a simple and reliable digital school fee management system that enables educational institutions to manage student payments, reduce financial record-keeping errors, and improve administrative efficiency.
+4. Product Objectives
+Primary objectives
+* Digitise student financial records.
+* Simplify school fee collection tracking.
+* Automatically calculate outstanding balances.
+* Generate professional payment receipts.
+* Reduce manual calculation errors.
+* Provide administrators with a financial overview.
+* Ensure the application works effectively on mobile phones.
+Business objectives
+* Save administrative time.
+* Reduce financial record-keeping losses.
+* Improve accountability.
+* Make payment information easily accessible.
+* Reduce dependence on paper-based records.
+* Provide a solution that small educational institutions can understand and use.
+5. Target Audience
+Educgest - Logiciel de Gestion Scolaire en Afrique
+Private School Administrators
+School owners and administrators responsible for managing students and monitoring school fee payments.
+Teesas Learning Centres – In-Person Academic Support & Tutoring | Teesas – Africa's Learning Gateway
+Tutorial Centre Managers
+Individuals managing student registration, class fees, and payment records.
+Germany launches skills empowerment scheme to boost women employability in Nigeria - Businessday NG
+Training Institute Owners
+Training centres that collect course fees through full or instalment payments.
+Financial Operating System for Schools | Kredl
+Bursars and Account Officers
+Staff responsible for recording payments, issuing receipts, and monitoring outstanding fees.
+6. User Roles and Permissions
+6.1 Administrator
+The administrator will have full access to the application.
+Permissions:
+* Log in and log out.
+* Access the dashboard.
+* Register students.
+* Edit student information.
+* Delete eligible student records.
+* Create and manage classes.
+* Set school fees.
+* Record payments.
+* View payment history.
+* Generate and print receipts.
+* View outstanding balances.
+* Manage school information.
+* View financial summaries.
+6.2 Bursar / Staff (Optional Enhancement)
+A limited-access account for staff responsible for recording payments.
+Permissions:
+* View students.
+* Record payments.
+* View payment history.
+* Generate receipts.
+* View outstanding balances.
+Staff should not have permission to delete financial records or change school settings.
+MVP decision: The initial version will focus on administrator access. Additional staff roles can be introduced after the core system is functional.
+7. Project Scope
+7.1 Minimum Viable Product (MVP)
+The first version of AcademyHub must include:
+* Administrator authentication.
+* Dashboard.
+* Student management.
+* Class management.
+* School fee configuration.
+* Payment recording.
+* Outstanding balance calculation.
+* Payment history.
+* Printable receipt generation.
+* Search and filtering.
+* School settings.
+* Responsive design.
+* Input validation.
+* Supabase database integration.
+* Public deployment.
+* Project README.
+7.2 Future Enhancements
+The following features are outside the initial MVP:
+* Online payment integration with Paystack.
+* Automated SMS payment notifications.
+* Email receipt delivery.
+* Parent and student portals.
+* Multiple school branches.
+* Automated payment reminders.
+* PDF receipt downloads.
+* Advanced financial analytics.
+* Expense management.
+* CSV and Excel exports.
+* Multiple staff accounts with role-based permissions.
+The initial application should prioritise functionality, usability, and reliability over unnecessary complexity.
+8. Functional Requirements
+8.1 Administrator Authentication
+Description
+The application should provide a secure login system that allows authorised administrators to access the school's financial records.
+School Management Software for Every Institution | Attenda
+attenda.online
+Features
+* Administrator login.
+* Email and password authentication.
+* Show/hide password.
+* Logout functionality.
+* Forgot password functionality.
+* Protected dashboard routes.
+* Clear error messages for incorrect credentials.
+* Persistent login sessions.
+Login fields
+* Email address.
+* Password.
+Acceptance criteria
+* A valid administrator can log in successfully.
+* Invalid credentials display an appropriate error.
+* Unauthenticated users cannot access the dashboard.
+* Logging out returns the user to the login page.
+8.2 Dashboard
+Description
+The dashboard will provide a central overview of the school's financial activities.
+Campus 24x7 | School & College ERP Software for India
+campus24x7.in
+Dashboard statistics
+The dashboard should display the following summary cards:
+Total Students
+250
+Total Collected
+₦8,500,000
+Outstanding Fees
+₦2,750,000
+Payments Today
+₦350,000
+Illustrative dashboard statistics. Actual figures will come from Supabase.
+Additional dashboard sections
+Recent payments
+Student
+	Class
+	Amount
+	Status
+	Daniel Adeyemi
+	JSS 1
+	₦45,000
+	Paid
+	Mary Okafor
+	JSS 2
+	₦30,000
+	Partial
+	Samuel Bello
+	Primary 5
+	₦25,000
+	Partial
+	Grace Adebayo
+	JSS 3
+	₦60,000
+	Paid
+	Financial overview
+* Total fees expected.
+* Total amount collected.
+* Total outstanding balance.
+* Number of fully paid students.
+* Number of partially paid students.
+* Number of students yet to pay.
+Quick actions
+* Add student.
+* Record payment.
+* View outstanding balances.
+* View payment history.
+Acceptance criteria
+* Dashboard statistics are calculated from actual database records.
+* Statistics update after a payment is recorded.
+* Recent payments appear in reverse chronological order.
+* Dashboard supports academic session and term filtering.
+* Dashboard displays appropriate empty states when no records exist.
+8.3 Student Management
+Description
+Administrators must be able to register, view, update, and manage student records.
+Edudash - Education Management Admin Dashboard Template by wowtheme7
+themeforest.net
+Student registration form
+Field
+	Type
+	Required
+	Student ID
+	Auto-generated
+	Yes
+	First Name
+	Text
+	Yes
+	Last Name
+	Text
+	Yes
+	Class
+	Dropdown
+	Yes
+	Parent/Guardian Name
+	Text
+	No
+	Phone Number
+	Telephone
+	No
+	Email Address
+	Email
+	No
+	Academic Session
+	Dropdown
+	Yes
+	Date Registered
+	Auto-generated
+	Yes
+	Status
+	Active/Inactive
+	Yes
+	Student ID format
+Student IDs should be generated automatically.
+Example:
+* ACH-2026-0001
+* ACH-2026-0002
+* ACH-2026-0003
+Each student must have a unique identifier.
+Student management features
+* Add a new student.
+* View all students.
+* View individual student details.
+* Edit student information.
+* Delete eligible student records.
+* Search by student name.
+* Search by student ID.
+* Filter students by class.
+* Filter by payment status.
+* View payment history.
+* View outstanding balance.
+Student profile
+DreamClass Price, Features, Reviews & Ratings - Capterra India
+capterra.in
+Each student profile should display:
+* Student's full name.
+* Student ID.
+* Class.
+* Academic session.
+* Guardian information.
+* Total school fees.
+* Total amount paid.
+* Outstanding balance.
+* Payment status.
+* Payment history.
+CRUD requirements
+Operation
+	Function
+	Create
+	Register a new student
+	Read
+	View student records
+	Update
+	Edit student information
+	Delete
+	Delete eligible student records
+	Students with existing financial transactions should be archived rather than permanently deleted to preserve payment history.
+Acceptance criteria
+* A student can be registered successfully.
+* Every student receives a unique ID.
+* Student information can be edited.
+* Student records can be searched and filtered.
+* Empty required fields are rejected.
+* Deleting a student requires confirmation.
+* Students with payment records cannot be permanently deleted.
+8.4 Class Management
+Description
+Administrators should be able to create and manage classes or training groups.
+Example classes
+Primary school
+* Primary 1
+* Primary 2
+* Primary 3
+* Primary 4
+* Primary 5
+* Primary 6
+Secondary school
+* JSS 1
+* JSS 2
+* JSS 3
+* SSS 1
+* SSS 2
+* SSS 3
+Training institute
+* Web Development
+* Graphic Design
+* Digital Marketing
+* Data Analysis
+* Computer Fundamentals
+The application should allow administrators to create their own class names rather than relying entirely on predefined classes.
+Class fields
+Field
+	Type
+	Class ID
+	Auto-generated
+	Class Name
+	Text
+	Class Description
+	Optional text
+	Status
+	Active/Inactive
+	Date Created
+	Automatic
+	Features
+* Create a class.
+* View all classes.
+* Edit a class.
+* Assign students to classes.
+* View the number of students in each class.
+* Set class fees.
+* Archive unused classes.
+Acceptance criteria
+* Administrators can create custom classes.
+* Students can be assigned to existing classes.
+* Duplicate class names should be prevented.
+* Classes with associated records should not be permanently deleted.
+8.5 School Fee Configuration
+Description
+Administrators must be able to define the expected school fee for each class and academic period.
+Fee configuration fields
+Field
+	Type
+	Required
+	Class
+	Dropdown
+	Yes
+	Academic Session
+	Dropdown
+	Yes
+	Term
+	Dropdown
+	Yes
+	Total Fee
+	Currency
+	Yes
+	Description
+	Text
+	No
+	Example fee structure
+Class
+	First Term
+	Second Term
+	Third Term
+	Primary 1
+	₦45,000
+	₦45,000
+	₦45,000
+	Primary 2
+	₦50,000
+	₦50,000
+	₦50,000
+	JSS 1
+	₦65,000
+	₦65,000
+	₦65,000
+	JSS 2
+	₦70,000
+	₦70,000
+	₦70,000
+	SSS 1
+	₦85,000
+	₦85,000
+	₦85,000
+	Features
+* Set fees for each class.
+* Configure fees by academic session and term.
+* View existing fee structures.
+* Edit fee structures.
+* Prevent duplicate fee configurations.
+* Support full and instalment payments.
+Business rules
+* School fees must be greater than zero.
+* Each class must have only one active fee structure per academic session and term.
+* Historical payment records must remain unchanged when fees are updated.
+* Changes to existing student fee obligations must be explicit and recorded.
+* A student's fee obligation should be established for the relevant academic period.
+8.6 Payment Recording
+Description
+Administrators should be able to record payments made by students.
+School Genie - School Management Software
+schoolgenie.in
+Payment form
+Field
+	Type
+	Required
+	Student
+	Searchable dropdown
+	Yes
+	Student ID
+	Automatically populated
+	Yes
+	Class
+	Automatically populated
+	Yes
+	Academic Session
+	Dropdown
+	Yes
+	Term
+	Dropdown
+	Yes
+	Total Fee
+	Automatically populated
+	Yes
+	Previous Payment
+	Automatically calculated
+	Yes
+	Outstanding Balance
+	Automatically calculated
+	Yes
+	Amount Paid
+	Currency input
+	Yes
+	Payment Date
+	Date picker
+	Yes
+	Payment Method
+	Dropdown
+	Yes
+	Transaction Reference
+	Text
+	Conditional
+	Notes
+	Text
+	No
+	Supported payment methods
+* Cash.
+* Bank Transfer.
+* POS.
+* Cheque.
+* Other.
+The application will record payments received externally. It will not process actual online payments in the MVP.
+Payment process
+Select Student
+Search by name or student ID
+Retrieve Fee Information
+Class, session, term and balance
+Enter Payment Details
+Amount, date and payment method
+Validate and Record Payment
+Save transaction to Supabase
+Update Outstanding Balance
+Generate Printable Receipt
+Payment example
+Payment calculation example
+Interactive example of how AcademyHub calculates balances.
+Total school fee (₦)
+Previous payments (₦)
+New payment (₦)
+Total fee
+₦65,000
+Total paid
+₦35,000
+Outstanding balance
+₦30,000
+Partially Paid
+Business rules
+* Payment amount must be greater than zero.
+* Payment amount cannot exceed the outstanding balance in the MVP.
+* Payment date cannot be in the future.
+* A valid student must be selected.
+* A payment method must be selected.
+* Each payment must have a unique receipt number.
+* A student can make multiple instalment payments.
+* Payments must be linked to the correct academic session and term.
+* Duplicate submissions must be prevented.
+* Payment records should not be silently modified or deleted.
+Acceptance criteria
+* Valid payments are saved successfully.
+* Outstanding balances update automatically.
+* Payment status updates automatically.
+* A unique receipt is generated for each successful payment.
+* Invalid payments are rejected with clear messages.
+8.7 Outstanding Balance Management
+Description
+The system should automatically calculate and display students who have not completed their school fee payments.
+School Admission Management System & Enrollment Software | Padasalai
+padasalai.app
+Balance calculation
+Outstanding Balance = Total School Fee − Total Amount Paid
+Payment status rules
+Fully Paid
+Paid
+Outstanding balance equals zero.
+Partially Paid
+Partial
+Some payment has been made, but a balance remains.
+Not Paid
+Unpaid
+No payment has been recorded against the fee obligation.
+Outstanding balances table
+Student
+	Class
+	Total Fee
+	Paid
+	Balance
+	John Musa
+	JSS 1
+	₦65,000
+	₦40,000
+	₦25,000
+	Esther James
+	JSS 2
+	₦70,000
+	₦20,000
+	₦50,000
+	David Peter
+	SSS 1
+	₦85,000
+	₦0
+	₦85,000
+	Mary Joseph
+	Primary 1
+	₦45,000
+	₦30,000
+	₦15,000
+	Features
+* View all outstanding balances.
+* Filter by class.
+* Filter by academic session.
+* Filter by term.
+* Search by student name or ID.
+* Sort by highest outstanding balance.
+* View individual payment history.
+* Display total outstanding fees.
+Acceptance criteria
+* Outstanding balances are calculated automatically.
+* Fully paid students are excluded from the outstanding balance list.
+* Filters return accurate results.
+* Outstanding balances update after new payments.
+8.8 Receipt Generation
+Description
+The application must generate a professional, printable receipt for every successfully recorded payment.
+14 Free School Fee Receipt Templates (Word | PDF)
+Receipt information
+Every receipt should contain:
+* School logo.
+* School name.
+* School address.
+* School contact information.
+* Receipt number.
+* Payment date.
+* Student name.
+* Student ID.
+* Class.
+* Academic session.
+* Term.
+* Total school fee.
+* Amount paid.
+* Previous payment.
+* Outstanding balance after payment.
+* Payment method.
+* Transaction reference, where applicable.
+* Name of administrator who recorded the payment.
+Sample receipt
+BRIGHT FUTURE ACADEMY
+Ibadan, Oyo State, NigeriaSchool Fee Payment Receipt
+Receipt No.
+ACH-RCP-000125
+Date
+15 December 2026
+Student Name
+Daniel Adeyemi
+Student ID
+ACH-2026-0025
+Class
+JSS 1
+Session
+2026/2027
+Term
+First Term
+Total School Fee₦65,000
+Previous Payments₦20,000
+Amount Paid
+₦15,000
+Outstanding Balance
+₦30,000
+Payment MethodBank Transfer
+Thank you for your payment.Generated by AcademyHub
+Illustrative receipt design.
+Receipt number format
+ACH-RCP-000001
+Each receipt number must be unique and automatically generated.
+Receipt features
+* Generate receipt immediately after payment.
+* Preview receipt before printing.
+* Print receipt using the browser's print function.
+* Reprint previous receipts.
+* Display school branding.
+* Support standard A4 printing.
+* Allow users to save as PDF through the browser's print dialog.
+Business rules
+* Receipts can only be generated for successful payment records.
+* Every receipt must have a unique receipt number.
+* Historical receipts must retain the original payment information.
+* Receipt printing must exclude navigation menus, buttons, and dashboard elements.
+Acceptance criteria
+* A receipt is generated for every recorded payment.
+* Receipt details match the stored transaction.
+* The receipt can be printed clearly.
+* Previous receipts can be retrieved and reprinted.
+8.9 Payment History
+Description
+Administrators should be able to view all previously recorded payments.
+Modern Fintech Dashboard UI Design by MD Shihab on Dribbble
+dribbble.com
+Payment history table
+Receipt No.
+	Student
+	Date
+	Amount
+	Method
+	ACH-001
+	Daniel Adeyemi
+	15/12/2026
+	₦15,000
+	Transfer
+	ACH-002
+	Mary Okafor
+	15/12/2026
+	₦30,000
+	Cash
+	ACH-003
+	Samuel Bello
+	14/12/2026
+	₦25,000
+	POS
+	Features
+* View all payments.
+* Search by student name.
+* Search by receipt number.
+* Filter by payment method.
+* Filter by date range.
+* Filter by class.
+* Filter by academic session.
+* View payment details.
+* Reprint receipts.
+* Sort by date or amount.
+Acceptance criteria
+* All recorded payments are displayed.
+* Search and filters work correctly.
+* Each transaction links to the correct student.
+* Administrators can retrieve and reprint receipts.
+8.10 Academic Session and Term Management
+Description
+The application should organise student fees and payments according to academic sessions and terms.
+Example academic sessions
+* 2025/2026
+* 2026/2027
+* 2027/2028
+Terms
+* First Term.
+* Second Term.
+* Third Term.
+For training institutes, the application may use a custom training period instead of traditional school terms.
+Features
+* Create academic sessions.
+* Set an active academic session.
+* Create or select terms.
+* View historical records.
+* Filter financial reports by session and term.
+Business rules
+* Previous session records must remain accessible.
+* Starting a new session must not erase old payment records.
+* Payments must be associated with the correct session and term.
+8.11 School Settings
+Description
+Administrators should be able to customise the institution's information.
+info.edusuite.asia
+Settings fields
+* School or institute name.
+* School logo.
+* School address.
+* Phone number.
+* Email address.
+* Currency.
+* Administrator name.
+Features
+* Update school information.
+* Upload or replace school logo.
+* Save school settings.
+* Automatically display school information on receipts.
+Acceptance criteria
+* School settings can be updated.
+* Changes are saved to Supabase.
+* Receipts display the configured school information.
+* Existing historical receipt information remains preserved where applicable.
+9. User Interface and Design Requirements
+9.1 Design Direction
+AcademyHub should have a modern, professional, clean, and welcoming interface.
+The application should feel like a real commercial school management product rather than a basic student project.
+Design characteristics
+* Clean and modern dashboard.
+* Consistent spacing.
+* Rounded cards and buttons.
+* Clear typography.
+* Professional icons.
+* Minimal visual clutter.
+* Readable financial figures.
+* Accessible colour contrast.
+* Simple navigation.
+* Consistent forms and tables.
+* Responsive layouts.
+9.2 Brand Identity
+AcademyHub
+School Fee Management System
+Recommended colour palette
+Primary Blue
+#174B87
+Secondary Blue
+#2563EB
+Success Green
+#16A34A
+Warning Amber
+#D97706
+Error Red
+#DC2626
+Background
+#F5F7FB
+Typography
+Recommended fonts:
+* Inter.
+* Poppins.
+* Plus Jakarta Sans.
+Use a consistent font family throughout the application.
+Button styles
+* Primary action: Blue.
+* Success action: Green.
+* Delete action: Red.
+* Secondary action: Neutral grey or outlined.
+* Print receipt: Clearly visible print icon.
+9.3 Desktop Layout
+School Management System - Admin's Dashboard by Udit Mahajan on Dribbble
+dribbble.com
+The desktop layout should include:
+* Left sidebar navigation.
+* Top navigation bar.
+* Main content area.
+* Dashboard summary cards.
+* Recent transactions.
+* Administrator profile menu.
+* Quick action buttons.
+Sidebar navigation
+AcademyHub
+Dashboard
+Students
+Classes
+Fee Structure
+Record Payment
+Payment History
+Outstanding Balances
+Academic Sessions
+School Settings
+Log Out
+9.4 Mobile Responsive Design
+Since many Nigerian users will access AcademyHub using their mobile phones, mobile responsiveness is a core requirement.
+SchoolOS - All in One School Management Software | Attendance, Fees, Homework & More
+Digital Payments Platform Nigeria: Accept & Transfer Money
+Best Fees Management System for Schools & Colleges in India
+14
+Mobile requirements
+* Mobile-first responsive layout.
+* Collapsible navigation menu.
+* Touch-friendly buttons.
+* Readable text without zooming.
+* Responsive forms.
+* Mobile-friendly student cards.
+* Responsive tables or horizontally scrollable tables.
+* Properly sized input fields.
+* No unwanted horizontal page scrolling.
+* Fast loading on slower internet connections.
+* Easy access to the record payment function.
+* Clear receipt preview and printing options.
+Supported screen sizes
+Device
+	Target width
+	Small mobile
+	320–374px
+	Standard mobile
+	375–480px
+	Tablet
+	768–1024px
+	Laptop
+	1024–1440px
+	Desktop
+	1440px and above
+	Mobile navigation
+The mobile interface should use a collapsible menu or navigation drawer instead of displaying the full desktop sidebar.
+10. Application Pages
+Page
+	Purpose
+	Priority
+	Login
+	Administrator authentication
+	Must Have
+	Dashboard
+	Financial and student overview
+	Must Have
+	Students
+	View and manage students
+	Must Have
+	Add Student
+	Register new students
+	Must Have
+	Student Profile
+	View student details and payments
+	Must Have
+	Edit Student
+	Update student information
+	Must Have
+	Classes
+	Manage classes
+	Must Have
+	Fee Structure
+	Configure school fees
+	Must Have
+	Record Payment
+	Register a payment
+	Must Have
+	Payment History
+	View previous transactions
+	Must Have
+	Receipt Preview
+	View and print receipts
+	Must Have
+	Outstanding Balances
+	Track unpaid fees
+	Must Have
+	Academic Sessions
+	Manage academic periods
+	Must Have
+	School Settings
+	Configure institution details
+	Must Have
+	Reports
+	Advanced financial reporting
+	Future
+	11. Technical Architecture
+11.1 Technology Stack
+Component
+	Technology
+	Development Platform
+	Google AI Studio
+	Frontend
+	React
+	Programming Language
+	TypeScript
+	Styling
+	Tailwind CSS
+	Backend
+	Supabase
+	Database
+	PostgreSQL
+	Authentication
+	Supabase Auth
+	Database Integration
+	Supabase JavaScript SDK
+	File Storage
+	Supabase Storage (school logo)
+	Receipt Printing
+	Browser Print API
+	Icons
+	Lucide React
+	Version Control
+	Git and GitHub
+	Deployment
+	Vercel / Netlify / Google AI Studio
+	Documentation
+	Markdown README
+	11.2 System Architecture
+School Administrator
+Mobile, Tablet or Desktop
+AcademyHub Frontend
+React · TypeScript · Tailwind CSS
+Supabase Backend
+Authentication · Database API · Storage
+PostgreSQL Database
+Students · Classes · Fees · Payments · Receipts
+Google AI Studio will be used to generate and develop the application, while Supabase will provide the persistent backend services.
+12. Database Design
+The application must use relational database tables rather than storing all records in a single table.
+12.1 Database Tables
+The recommended database structure contains the following tables:
+Table
+	Purpose
+	profiles
+	Administrator profile information
+	students
+	Student records
+	classes
+	School classes or training groups
+	academic_sessions
+	Academic year records
+	terms
+	Academic terms
+	fee_structures
+	Expected fees by class and period
+	student_fees
+	Individual student fee obligations
+	payments
+	Payment transactions
+	school_settings
+	Institution information
+	Receipts can be generated directly from payment records using a unique receipt number, so a separate receipts table is not required for the MVP.
+12.2 Entity Relationship Diagram
+Conceptual database relationships. Foreign keys should enforce the relevant relationships.
+Key relationships
+* One class can have many students.
+* One academic session can have many terms.
+* One class can have multiple fee structures across different periods.
+* One student can have multiple fee obligations across academic periods.
+* One student fee obligation can have multiple payments.
+* One administrator can record multiple payments.
+12.3 Database Schema
+Table 1: profiles
+Column
+	Data Type
+	Description
+	id
+	UUID
+	Primary key, linked to Auth user
+	full_name
+	Text
+	Administrator name
+	email
+	Text
+	Email address
+	role
+	Text
+	Administrator role
+	created_at
+	Timestamp
+	Creation date
+	Table 2: students
+Column
+	Data Type
+	Description
+	id
+	UUID
+	Primary key
+	student_code
+	Text
+	Unique student ID
+	first_name
+	Text
+	First name
+	last_name
+	Text
+	Last name
+	class_id
+	UUID
+	Foreign key
+	guardian_name
+	Text
+	Guardian's name
+	phone
+	Text
+	Contact number
+	email
+	Text
+	Optional email
+	status
+	Text
+	Active or inactive
+	created_at
+	Timestamp
+	Creation date
+	updated_at
+	Timestamp
+	Last update
+	Table 3: classes
+Column
+	Data Type
+	Description
+	id
+	UUID
+	Primary key
+	name
+	Text
+	Class name
+	description
+	Text
+	Optional description
+	status
+	Text
+	Active or inactive
+	created_at
+	Timestamp
+	Creation date
+	Table 4: academic_sessions
+Column
+	Data Type
+	Description
+	id
+	UUID
+	Primary key
+	name
+	Text
+	Example: 2026/2027
+	start_date
+	Date
+	Session start
+	end_date
+	Date
+	Session end
+	is_active
+	Boolean
+	Current session
+	created_at
+	Timestamp
+	Creation date
+	Table 5: terms
+Column
+	Data Type
+	Description
+	id
+	UUID
+	Primary key
+	session_id
+	UUID
+	Foreign key
+	name
+	Text
+	Term name
+	start_date
+	Date
+	Start date
+	end_date
+	Date
+	End date
+	created_at
+	Timestamp
+	Creation date
+	Table 6: fee_structures
+Column
+	Data Type
+	Description
+	id
+	UUID
+	Primary key
+	class_id
+	UUID
+	Foreign key
+	session_id
+	UUID
+	Foreign key
+	term_id
+	UUID
+	Foreign key
+	amount
+	Numeric(12,2)
+	Expected fee
+	description
+	Text
+	Fee description
+	created_at
+	Timestamp
+	Creation date
+	Table 7: student_fees
+This table stores the actual fee assigned to each student for a particular academic period. It prevents future fee structure changes from altering historical obligations.
+Column
+	Data Type
+	Description
+	id
+	UUID
+	Primary key
+	student_id
+	UUID
+	Foreign key
+	fee_structure_id
+	UUID
+	Foreign key
+	session_id
+	UUID
+	Foreign key
+	term_id
+	UUID
+	Foreign key
+	amount_due
+	Numeric(12,2)
+	Assigned fee
+	created_at
+	Timestamp
+	Creation date
+	Table 8: payments
+Column
+	Data Type
+	Description
+	id
+	UUID
+	Primary key
+	student_fee_id
+	UUID
+	Foreign key
+	receipt_number
+	Text
+	Unique receipt number
+	amount_paid
+	Numeric(12,2)
+	Payment amount
+	payment_date
+	Date
+	Payment date
+	payment_method
+	Text
+	Payment method
+	transaction_reference
+	Text
+	Optional reference
+	notes
+	Text
+	Optional notes
+	recorded_by
+	UUID
+	Administrator ID
+	balance_after_payment
+	Numeric(12,2)
+	Receipt balance snapshot
+	created_at
+	Timestamp
+	Creation timestamp
+	Table 9: school_settings
+Column
+	Data Type
+	Description
+	id
+	UUID
+	Primary key
+	school_name
+	Text
+	Institution name
+	school_address
+	Text
+	Institution address
+	school_phone
+	Text
+	Contact number
+	school_email
+	Text
+	Contact email
+	logo_url
+	Text
+	Logo location
+	currency
+	Text
+	NGN
+	updated_at
+	Timestamp
+	Last update
+	13. Business Logic and Calculations
+13.1 Total Amount Paid
+Total Amount Paid = Sum of all valid payments for a student's fee obligation.
+Example:
+Payment
+	Amount
+	First payment
+	₦20,000
+	Second payment
+	₦15,000
+	Third payment
+	₦10,000
+	Total paid
+	₦45,000
+	13.2 Outstanding Balance
+Example:
+Outstanding balance: ₦20,000
+13.3 Payment Status
+Condition
+	Status
+	Total paid = 0
+	Unpaid
+	Total paid > 0 and < total fee
+	Partially Paid
+	Total paid = total fee
+	Fully Paid
+	13.4 Dashboard Calculations
+Total Students
+Count of active student records.
+Total Expected Fees
+Sum of assigned student fee obligations for the selected academic period.
+Total Collected
+Sum of recorded payments for the selected academic period.
+Total Outstanding
+Total Expected Fees − Total Collected.
+Collection Rate
+Example collection performance
+Illustrative financial overview
+75%
+Collected
+₦7,500,000
+Outstanding
+₦2,500,000
+Total expected
+₦10,000,000
+All financial calculations must be based on database records rather than hardcoded values. The collection rate should display zero or an appropriate empty state when no fees have been assigned.
+14. Input Validation Requirements
+The application must validate all user inputs before saving records.
+Field
+	Validation
+	First Name
+	Required; cannot be empty
+	Last Name
+	Required; cannot be empty
+	Student ID
+	Automatically generated and unique
+	Class
+	Must be an existing class
+	Email
+	Valid format when provided
+	Phone Number
+	Valid telephone format when provided
+	School Fee
+	Must be greater than zero
+	Payment Amount
+	Must be greater than zero
+	Payment Amount
+	Must not exceed outstanding balance
+	Payment Date
+	Required; cannot be in the future
+	Payment Method
+	Required; valid option
+	Receipt Number
+	Automatically generated and unique
+	Academic Session
+	Required
+	Term
+	Must belong to selected session
+	Validation messages
+Examples:
+* "Student first name is required."
+* "Please select a class."
+* "Payment amount must be greater than zero."
+* "Payment exceeds the outstanding balance."
+* "Please select a valid payment date."
+* "This student ID already exists."
+* "Payment recorded successfully."
+* "Unable to save payment. Please try again."
+Validation should occur both in the interface and at the database/backend level.
+15. Non-Functional Requirements
+15.1 Performance
+* Dashboard should load within approximately three seconds under normal network conditions.
+* Forms should respond promptly.
+* Database queries should be efficient.
+* Large student lists should support pagination.
+* Avoid unnecessary data fetching.
+15.2 Usability
+* Simple and intuitive navigation.
+* Clear labels and instructions.
+* Consistent interface design.
+* Helpful error messages.
+* Confirmation messages after successful actions.
+* Loading indicators during database operations.
+* Empty states when no records exist.
+15.3 Data Security and Privacy
+* Require administrator authentication.
+* Protect student and payment records from unauthorised access.
+* Use Supabase's access controls for database records.
+* Keep privileged backend credentials out of the frontend.
+* Do not store passwords in application tables.
+* Restrict access to student information.
+* Preserve financial transaction history.
+* Avoid exposing student records through public pages.
+15.4 Reliability
+* Prevent duplicate payment submissions.
+* Prevent negative payment amounts.
+* Preserve existing records after page refresh.
+* Handle database connection failures gracefully.
+* Ensure payment recording and balance validation occur consistently.
+* Avoid partial or incomplete transactions.
+15.5 Accessibility
+* Clear text contrast.
+* Readable font sizes.
+* Keyboard-accessible forms.
+* Descriptive button labels.
+* Visible focus indicators.
+* Status indicators that use text as well as colour.
+15.6 Maintainability
+* Modular components.
+* Reusable forms and tables.
+* Organised project folders.
+* Clear variable and function names.
+* Documented database relationships.
+* Environment-based configuration.
+* Comprehensive README.
+16. Recommended Project Folder Structure
+AcademyHub/
+│
+├── public/
+│   ├── logo.svg
+│   └── favicon.ico
+│
+├── src/
+│   ├── assets/
+│   │
+│   ├── components/
+│   │   ├── Sidebar.tsx
+│   │   ├── Navbar.tsx
+│   │   ├── StatCard.tsx
+│   │   ├── StudentForm.tsx
+│   │   ├── PaymentForm.tsx
+│   │   ├── Receipt.tsx
+│   │   ├── DataTable.tsx
+│   │   ├── Modal.tsx
+│   │   └── ProtectedRoute.tsx
+│   │
+│   ├── pages/
+│   │   ├── Login.tsx
+│   │   ├── Dashboard.tsx
+│   │   ├── Students.tsx
+│   │   ├── StudentDetails.tsx
+│   │   ├── Classes.tsx
+│   │   ├── FeeStructure.tsx
+│   │   ├── RecordPayment.tsx
+│   │   ├── PaymentHistory.tsx
+│   │   ├── OutstandingBalances.tsx
+│   │   ├── ReceiptPreview.tsx
+│   │   ├── AcademicSessions.tsx
+│   │   └── SchoolSettings.tsx
+│   │
+│   ├── services/
+│   │   ├── studentService.ts
+│   │   ├── classService.ts
+│   │   ├── paymentService.ts
+│   │   ├── feeService.ts
+│   │   └── receiptService.ts
+│   │
+│   ├── hooks/
+│   ├── context/
+│   ├── types/
+│   ├── utils/
+│   │   ├── currency.ts
+│   │   ├── validation.ts
+│   │   └── date.ts
+│   │
+│   ├── lib/
+│   │   └── supabase.ts
+│   │
+│   ├── App.tsx
+│   ├── main.tsx
+│   └── index.css
+│
+├── supabase/
+│   └── migrations/
+│
+├── .env.example
+├── .gitignore
+├── package.json
+├── README.md
+└── vite.config.ts
+17. User Journey
+Journey 1: Registering a Student
+1. Administrator logs in.
+2. Administrator opens the dashboard.
+3. Administrator selects Students.
+4. Administrator clicks Add Student.
+5. Administrator enters student information.
+6. Administrator selects a class.
+7. Administrator submits the form.
+8. The system validates the information.
+9. The student record is saved.
+10. A unique student ID is generated.
+11. A success message is displayed.
+12. The appropriate fee obligation is assigned for the selected academic period.
+Journey 2: Recording a Payment
+1. Administrator selects Record Payment.
+2. Administrator searches for the student.
+3. The system retrieves the student's fee information.
+4. Administrator enters the payment amount.
+5. Administrator selects the payment method.
+6. Administrator enters the payment date.
+7. The system validates the transaction.
+8. Administrator confirms the payment.
+9. Payment is saved to Supabase.
+10. Outstanding balance is updated.
+11. A receipt is generated.
+12. Administrator can print the receipt.
+Journey 3: Checking Outstanding Fees
+1. Administrator opens Outstanding Balances.
+2. Administrator selects an academic session.
+3. Administrator selects a term.
+4. Administrator optionally filters by class.
+5. The system displays students with outstanding fees.
+6. Administrator selects a student.
+7. The system displays the student's payment history and balance.
+18. Development Roadmap
+The application should be developed in phases using Google AI Studio. Each phase should be completed and tested before proceeding to the next.
+01
+Phase 1
+Project Foundation
+Set up React, TypeScript, Tailwind CSS, application routing, branding, and responsive layouts.
+02
+Phase 2
+Supabase Integration
+Connect Supabase, create relational tables, establish database relationships, and configure persistent data storage.
+03
+Phase 3
+Authentication
+Implement administrator login, logout, protected pages, and session management.
+04
+Phase 4
+Dashboard
+Build dashboard cards, financial summaries, recent payments, and quick actions using real database data.
+05
+Phase 5
+Student Management
+Implement student registration, viewing, editing, deletion or archiving, search, and filtering.
+06
+Phase 6
+Class and Academic Management
+Implement class management, academic sessions, terms, and student class assignments.
+07
+Phase 7
+School Fee Configuration
+Create fee structures and assign student fee obligations by class and academic period.
+08
+Phase 8
+Payment Recording
+Record full and partial payments, validate amounts, and update outstanding balances.
+09
+Phase 9
+Receipt Generation
+Generate unique receipt numbers, receipt previews, and printable receipts.
+10
+Phase 10
+Payment History and Balances
+Implement payment history, outstanding balance lists, search, and filters.
+11
+Phase 11
+School Settings
+Implement school branding, contact information, and receipt customisation.
+12
+Phase 12
+Testing and Refinement
+Test all functionality, validation, financial calculations, mobile responsiveness, and error handling.
+13
+Phase 13
+Deployment and Documentation
+Deploy the application publicly, complete the README, and verify the production application.
+19. Testing Requirements
+19.1 Functional Testing
+Test Case
+	Expected Result
+	Administrator login
+	Dashboard opens
+	Incorrect login
+	Error message displayed
+	Add student
+	Student saved
+	Edit student
+	Information updated
+	Delete eligible student
+	Record removed after confirmation
+	Add class
+	Class saved
+	Set school fee
+	Fee structure saved
+	Record full payment
+	Balance becomes zero
+	Record partial payment
+	Balance reduces correctly
+	Enter negative payment
+	Payment rejected
+	Enter excessive payment
+	Payment rejected
+	Generate receipt
+	Unique receipt displayed
+	Print receipt
+	Clean printable receipt
+	Search student
+	Matching records displayed
+	Filter by class
+	Correct students displayed
+	Logout
+	Session ends
+	19.2 Financial Calculation Testing
+Example test scenario
+Student fee obligation: ₦65,000
+First payment
+₦20,000
+Expected balance: ₦45,000
+Second payment
+₦15,000
+Expected balance: ₦30,000
+Third payment
+₦30,000
+Expected balance: ₦0
+Fully Paid
+Additional financial tests should cover:
+* Multiple instalment payments.
+* Zero payment amount.
+* Negative payment amount.
+* Duplicate payment submission.
+* Payment exceeding balance.
+* Multiple academic sessions.
+* Fee changes without altering historical receipts.
+* Simultaneous payment submissions against the same balance.
+19.3 Responsive Testing
+Test the application on:
+* Android phones.
+* iPhones.
+* Tablets.
+* Laptops.
+* Desktop computers.
+Test using:
+* Google Chrome.
+* Microsoft Edge.
+* Mozilla Firefox.
+* Safari.
+20. Deployment Requirements
+The completed application must have a publicly accessible URL.
+Recommended deployment platforms
+How to Use Vercel - Getting Started Guide (2026) | Delv
+Vercel
+Recommended for deploying the React application.
+vercel.com
+Netlify Logo Png | Netlify Logo Vector | Netlify: The Web's Deployment Backbone | Infinite Scalability | Modern Jamstack Architecture - freepng
+Netlify
+Alternative platform for hosting the frontend.
+netlify.com
+File:Google AI Studio icon (May 2026).svg - Wikimedia Commons
+Google AI Studio
+Development platform and application preview.
+aistudio.google.com
+Deployment checklist
+* Supabase project created.
+* Database tables created.
+* Database relationships configured.
+* Administrator account created.
+* Environment variables configured.
+* Application tested.
+* Production build completed.
+* Public application URL available.
+* Authentication tested on deployed application.
+* Payment recording tested.
+* Receipt printing tested.
+* Mobile responsiveness verified.
+The publicly accessible link should lead to the application login page, not expose private student records.
+21. README Requirements
+The project must include a comprehensive README.md file.
+The README should contain:
+AcademyHub
+Project Description
+Explain what AcademyHub does and the problem it solves.
+Target Audience
+* Private schools.
+* Tutorial centres.
+* Training institutes.
+* School administrators.
+* Bursars.
+Features
+* Student management.
+* Class management.
+* School fee configuration.
+* Payment recording.
+* Outstanding balance calculation.
+* Printable receipts.
+* Financial dashboard.
+* Payment history.
+Technology Stack
+* Google AI Studio.
+* React.
+* TypeScript.
+* Tailwind CSS.
+* Supabase.
+* PostgreSQL.
+Installation Instructions
+Explain how to:
+1. Clone the GitHub repository.
+2. Install project dependencies.
+3. Create a Supabase project.
+4. Configure the database.
+5. Configure environment variables.
+6. Start the application locally.
+Environment Variables
+VITE_SUPABASE_URL=your_supabase_url
+VITE_SUPABASE_ANON_KEY=your_supabase_anon_key
+Usage Instructions
+Explain how to:
+* Log in.
+* Configure school settings.
+* Create a class.
+* Create an academic session.
+* Set school fees.
+* Register students.
+* Record payments.
+* Generate receipts.
+* View outstanding balances.
+Live Demo
+Include the publicly deployed application URL.
+Screenshots
+Include screenshots of the main application pages.
+Author
+Include the developer's name and GitHub profile.
+22. Success Metrics
+AcademyHub will be considered successful if it achieves the following:
+Metric
+	Target
+	Student registration
+	Under 1 minute
+	Payment recording
+	Under 1 minute
+	Receipt generation
+	Immediately after successful payment
+	Balance calculation
+	Automatic and accurate
+	Payment history retrieval
+	Under 10 seconds
+	Mobile usability
+	All core functions accessible
+	Financial accuracy
+	All calculation tests pass
+	Data persistence
+	Records retained after refresh
+	Public deployment
+	Working accessible URL
+	CRUD functionality
+	Complete for student records
+	23. MVP Acceptance Checklist
+Project completion tracker
+0 / 29
+Core application
+Administrator login and logout
+Responsive dashboard
+Protected application pages
+School settings
+Student and class management
+Add students
+View students
+Edit students
+Delete or archive eligible students
+Create and manage classes
+Search and filter students
+Financial management
+Configure school fees
+Assign student fee obligations
+Record full payments
+Record partial payments
+Calculate outstanding balances
+Display payment status
+View payment history
+Receipt management
+Generate unique receipt numbers
+Preview receipts
+Print receipts
+Reprint previous receipts
+Technical requirements
+Google AI Studio development
+Supabase relational database
+Student CRUD functionality
+Input validation
+Mobile responsive design
+Consistent colours and fonts
+Public deployment
+README documentation
+24. Economic Value of AcademyHub
+AcademyHub should provide measurable value to educational institutions.
+Existing Challenge
+	AcademyHub Solution
+	Business Benefit
+	Manual fee calculation
+	Automatic balance calculation
+	Reduces errors
+	Paper payment records
+	Digital database
+	Reduces record loss
+	Handwritten receipts
+	Printable digital receipts
+	Saves time
+	Untracked outstanding fees
+	Outstanding balance dashboard
+	Improves fee collection
+	Difficult record retrieval
+	Search and filtering
+	Improves efficiency
+	Poor financial visibility
+	Financial dashboard
+	Better decision-making
+	Inconsistent receipts
+	Unique receipt numbers
+	Improves accountability
+	Multiple instalments
+	Payment history
+	Easier reconciliation
+	Potential business model
+AcademyHub could eventually be commercialised through:
+* Monthly subscription plans.
+* Annual school subscriptions.
+* One-time installation fees.
+* Custom branding services.
+* Premium reporting features.
+* Multi-branch management subscriptions.
+* Maintenance and support services.
+These monetisation features are not required for the initial MVP.
+25. Future Product Roadmap
+Version 1.0 — Core MVP
+* Student management.
+* Class management.
+* Fee configuration.
+* Payment recording.
+* Balance calculation.
+* Printable receipts.
+* Dashboard.
+* Authentication.
+Version 1.1 — Reporting
+* CSV export.
+* Excel export.
+* Monthly financial reports.
+* Class-based reports.
+* Collection performance charts.
+Version 2.0 — Online Payments
+* Paystack integration.
+* Online payment verification.
+* Automated payment recording.
+* Digital payment receipts.
+* Payment notifications.
+Version 3.0 — Parent Portal
+* Parent authentication.
+* Student fee viewing.
+* Payment history.
+* Receipt downloads.
+* Outstanding balance notifications.
+Version 4.0 — Multi-School Platform
+* Multiple institution accounts.
+* School-specific databases or isolated records.
+* Subscription management.
+* Multiple branches.
+* Role-based staff management.
+* Super administrator dashboard.
+26. Project Deliverables
+The completed AcademyHub project must include:
+1. A fully functional web application.
+2. Google AI Studio project.
+3. Supabase backend.
+4. Relational PostgreSQL database.
+5. Administrator authentication.
+6. Student CRUD operations.
+7. Class management.
+8. School fee configuration.
+9. Payment recording system.
+10. Automatic balance calculation.
+11. Printable receipt generation.
+12. Responsive mobile and desktop interface.
+13. Publicly accessible application URL.
+14. GitHub source code repository.
+15. Comprehensive README.
+16. Tested functionality.
+27. Final Product Requirement
+AcademyHub must be developed as a functional business application rather than a visual prototype.
+Every major button, form, navigation link, and dashboard statistic must work correctly.
+The application must use real Supabase database records instead of relying on hardcoded or temporary sample data.
+The system should be simple enough for a school administrator with basic computer knowledge to operate without extensive training.
+The goal is not to build something perfect. The goal is to build something functional, economically useful, easy to understand, and capable of solving real school fee management problems.
+28. Project Summary
+AcademyHub
+School Fee Payment & Receipt Management System
+Student Management
+Class Management
+Fee Configuration
+Payment Recording
+Receipt Generation
+Financial Dashboard
+Supabase Database
+Mobile Responsive Interface
+Development approach: Build AcademyHub in the 13 phases outlined above using Google AI Studio, with Supabase as the persistent backend.
+cademyHub – School Fee Payment & Receipt Management System
+Fees & Finance Dashboard from the GLearn School Management SaaS by Deluwar Rahi on Dribbble
+Waresoft | Éditeur logiciel & développement SaaS sur mesure
+14 Free School Fee Receipt Templates (Word | PDF)
+13
+Product Requirements Document · Version 1.0
+Project Information
+	Details
+	Project Name
+	AcademyHub
+	Project Type
+	School Fee Payment & Receipt Records
+	Development Platform
+	Google AI Studio
+	Backend
+	Supabase
+	Database
+	PostgreSQL (Supabase)
+	Target Users
+	Private schools, tutorial centres and training institutes
+	Application Type
+	Responsive Web Application
+	Currency
+	Nigerian Naira (₦)
+	Deployment
+	Vercel, Netlify or Google AI Studio
+	Project Status
+	Planning
+	Version
+	1.0
+	1. Executive Summary
+AcademyHub is a web-based school fee payment and receipt management application designed to help private schools, tutorial centres, and training institutes manage students' financial records efficiently.
+Many small educational institutions still rely on notebooks, handwritten receipts, spreadsheets, and manual calculations to track school fee payments. These methods can lead to missing records, incorrect balances, duplicate receipts, and difficulties identifying students who have not completed their payments.
+AcademyHub will provide a centralised digital platform where school administrators can:
+* Register students and assign them to classes.
+* Set school fees for each class.
+* Record full and partial payments.
+* Automatically calculate outstanding balances.
+* Generate unique, printable payment receipts.
+* Monitor total payments and outstanding fees.
+* Search and manage student payment records.
+The primary goal is to build a practical, affordable, mobile-friendly application that solves real financial record-keeping problems for educational institutions.
+2. Problem Statement
+Many private schools and training institutes experience the following challenges:
+* Loss of handwritten payment records.
+* Difficulty tracking students who have paid their fees.
+* Incorrect calculation of outstanding balances.
+* Difficulty retrieving previous payment receipts.
+* Time-consuming financial reconciliation.
+* Duplicate or inconsistent receipt numbers.
+* Limited visibility into total school fee revenue.
+* Poor record organisation across classes and academic sessions.
+* Difficulty managing instalment payments.
+AcademyHub will address these challenges by automating fee calculations, centralising payment records, and generating standardised receipts.
+3. Product Vision
+To become a simple and reliable digital school fee management system that enables educational institutions to manage student payments, reduce financial record-keeping errors, and improve administrative efficiency.
+4. Product Objectives
+Primary objectives
+* Digitise student financial records.
+* Simplify school fee collection tracking.
+* Automatically calculate outstanding balances.
+* Generate professional payment receipts.
+* Reduce manual calculation errors.
+* Provide administrators with a financial overview.
+* Ensure the application works effectively on mobile phones.
+Business objectives
+* Save administrative time.
+* Reduce financial record-keeping losses.
+* Improve accountability.
+* Make payment information easily accessible.
+* Reduce dependence on paper-based records.
+* Provide a solution that small educational institutions can understand and use.
+5. Target Audience
+Educgest - Logiciel de Gestion Scolaire en Afrique
+Private School Administrators
+School owners and administrators responsible for managing students and monitoring school fee payments.
+Teesas Learning Centres – In-Person Academic Support & Tutoring | Teesas – Africa's Learning Gateway
+Tutorial Centre Managers
+Individuals managing student registration, class fees, and payment records.
+Germany launches skills empowerment scheme to boost women employability in Nigeria - Businessday NG
+Training Institute Owners
+Training centres that collect course fees through full or instalment payments.
+Financial Operating System for Schools | Kredl
+Bursars and Account Officers
+Staff responsible for recording payments, issuing receipts, and monitoring outstanding fees.
+6. User Roles and Permissions
+6.1 Administrator
+The administrator will have full access to the application.
+Permissions:
+* Log in and log out.
+* Access the dashboard.
+* Register students.
+* Edit student information.
+* Delete eligible student records.
+* Create and manage classes.
+* Set school fees.
+* Record payments.
+* View payment history.
+* Generate and print receipts.
+* View outstanding balances.
+* Manage school information.
+* View financial summaries.
+6.2 Bursar / Staff (Optional Enhancement)
+A limited-access account for staff responsible for recording payments.
+Permissions:
+* View students.
+* Record payments.
+* View payment history.
+* Generate receipts.
+* View outstanding balances.
+Staff should not have permission to delete financial records or change school settings.
+MVP decision: The initial version will focus on administrator access. Additional staff roles can be introduced after the core system is functional.
+7. Project Scope
+7.1 Minimum Viable Product (MVP)
+The first version of AcademyHub must include:
+* Administrator authentication.
+* Dashboard.
+* Student management.
+* Class management.
+* School fee configuration.
+* Payment recording.
+* Outstanding balance calculation.
+* Payment history.
+* Printable receipt generation.
+* Search and filtering.
+* School settings.
+* Responsive design.
+* Input validation.
+* Supabase database integration.
+* Public deployment.
+* Project README.
+7.2 Future Enhancements
+The following features are outside the initial MVP:
+* Online payment integration with Paystack.
+* Automated SMS payment notifications.
+* Email receipt delivery.
+* Parent and student portals.
+* Multiple school branches.
+* Automated payment reminders.
+* PDF receipt downloads.
+* Advanced financial analytics.
+* Expense management.
+* CSV and Excel exports.
+* Multiple staff accounts with role-based permissions.
+The initial application should prioritise functionality, usability, and reliability over unnecessary complexity.
+8. Functional Requirements
+8.1 Administrator Authentication
+Description
+The application should provide a secure login system that allows authorised administrators to access the school's financial records.
+School Management Software for Every Institution | Attenda
+attenda.online
+Features
+* Administrator login.
+* Email and password authentication.
+* Show/hide password.
+* Logout functionality.
+* Forgot password functionality.
+* Protected dashboard routes.
+* Clear error messages for incorrect credentials.
+* Persistent login sessions.
+Login fields
+* Email address.
+* Password.
+Acceptance criteria
+* A valid administrator can log in successfully.
+* Invalid credentials display an appropriate error.
+* Unauthenticated users cannot access the dashboard.
+* Logging out returns the user to the login page.
+8.2 Dashboard
+Description
+The dashboard will provide a central overview of the school's financial activities.
+Campus 24x7 | School & College ERP Software for India
+campus24x7.in
+Dashboard statistics
+The dashboard should display the following summary cards:
+Total Students
+250
+Total Collected
+₦8,500,000
+Outstanding Fees
+₦2,750,000
+Payments Today
+₦350,000
+Illustrative dashboard statistics. Actual figures will come from Supabase.
+Additional dashboard sections
+Recent payments
+Student
+	Class
+	Amount
+	Status
+	Daniel Adeyemi
+	JSS 1
+	₦45,000
+	Paid
+	Mary Okafor
+	JSS 2
+	₦30,000
+	Partial
+	Samuel Bello
+	Primary 5
+	₦25,000
+	Partial
+	Grace Adebayo
+	JSS 3
+	₦60,000
+	Paid
+	Financial overview
+* Total fees expected.
+* Total amount collected.
+* Total outstanding balance.
+* Number of fully paid students.
+* Number of partially paid students.
+* Number of students yet to pay.
+Quick actions
+* Add student.
+* Record payment.
+* View outstanding balances.
+* View payment history.
+Acceptance criteria
+* Dashboard statistics are calculated from actual database records.
+* Statistics update after a payment is recorded.
+* Recent payments appear in reverse chronological order.
+* Dashboard supports academic session and term filtering.
+* Dashboard displays appropriate empty states when no records exist.
+8.3 Student Management
+Description
+Administrators must be able to register, view, update, and manage student records.
+Edudash - Education Management Admin Dashboard Template by wowtheme7
+themeforest.net
+Student registration form
+Field
+	Type
+	Required
+	Student ID
+	Auto-generated
+	Yes
+	First Name
+	Text
+	Yes
+	Last Name
+	Text
+	Yes
+	Class
+	Dropdown
+	Yes
+	Parent/Guardian Name
+	Text
+	No
+	Phone Number
+	Telephone
+	No
+	Email Address
+	Email
+	No
+	Academic Session
+	Dropdown
+	Yes
+	Date Registered
+	Auto-generated
+	Yes
+	Status
+	Active/Inactive
+	Yes
+	Student ID format
+Student IDs should be generated automatically.
+Example:
+* ACH-2026-0001
+* ACH-2026-0002
+* ACH-2026-0003
+Each student must have a unique identifier.
+Student management features
+* Add a new student.
+* View all students.
+* View individual student details.
+* Edit student information.
+* Delete eligible student records.
+* Search by student name.
+* Search by student ID.
+* Filter students by class.
+* Filter by payment status.
+* View payment history.
+* View outstanding balance.
+Student profile
+DreamClass Price, Features, Reviews & Ratings - Capterra India
+capterra.in
+Each student profile should display:
+* Student's full name.
+* Student ID.
+* Class.
+* Academic session.
+* Guardian information.
+* Total school fees.
+* Total amount paid.
+* Outstanding balance.
+* Payment status.
+* Payment history.
+CRUD requirements
+Operation
+	Function
+	Create
+	Register a new student
+	Read
+	View student records
+	Update
+	Edit student information
+	Delete
+	Delete eligible student records
+	Students with existing financial transactions should be archived rather than permanently deleted to preserve payment history.
+Acceptance criteria
+* A student can be registered successfully.
+* Every student receives a unique ID.
+* Student information can be edited.
+* Student records can be searched and filtered.
+* Empty required fields are rejected.
+* Deleting a student requires confirmation.
+* Students with payment records cannot be permanently deleted.
+8.4 Class Management
+Description
+Administrators should be able to create and manage classes or training groups.
+Example classes
+Primary school
+* Primary 1
+* Primary 2
+* Primary 3
+* Primary 4
+* Primary 5
+* Primary 6
+Secondary school
+* JSS 1
+* JSS 2
+* JSS 3
+* SSS 1
+* SSS 2
+* SSS 3
+Training institute
+* Web Development
+* Graphic Design
+* Digital Marketing
+* Data Analysis
+* Computer Fundamentals
+The application should allow administrators to create their own class names rather than relying entirely on predefined classes.
+Class fields
+Field
+	Type
+	Class ID
+	Auto-generated
+	Class Name
+	Text
+	Class Description
+	Optional text
+	Status
+	Active/Inactive
+	Date Created
+	Automatic
+	Features
+* Create a class.
+* View all classes.
+* Edit a class.
+* Assign students to classes.
+* View the number of students in each class.
+* Set class fees.
+* Archive unused classes.
+Acceptance criteria
+* Administrators can create custom classes.
+* Students can be assigned to existing classes.
+* Duplicate class names should be prevented.
+* Classes with associated records should not be permanently deleted.
+8.5 School Fee Configuration
+Description
+Administrators must be able to define the expected school fee for each class and academic period.
+Fee configuration fields
+Field
+	Type
+	Required
+	Class
+	Dropdown
+	Yes
+	Academic Session
+	Dropdown
+	Yes
+	Term
+	Dropdown
+	Yes
+	Total Fee
+	Currency
+	Yes
+	Description
+	Text
+	No
+	Example fee structure
+Class
+	First Term
+	Second Term
+	Third Term
+	Primary 1
+	₦45,000
+	₦45,000
+	₦45,000
+	Primary 2
+	₦50,000
+	₦50,000
+	₦50,000
+	JSS 1
+	₦65,000
+	₦65,000
+	₦65,000
+	JSS 2
+	₦70,000
+	₦70,000
+	₦70,000
+	SSS 1
+	₦85,000
+	₦85,000
+	₦85,000
+	Features
+* Set fees for each class.
+* Configure fees by academic session and term.
+* View existing fee structures.
+* Edit fee structures.
+* Prevent duplicate fee configurations.
+* Support full and instalment payments.
+Business rules
+* School fees must be greater than zero.
+* Each class must have only one active fee structure per academic session and term.
+* Historical payment records must remain unchanged when fees are updated.
+* Changes to existing student fee obligations must be explicit and recorded.
+* A student's fee obligation should be established for the relevant academic period.
+8.6 Payment Recording
+Description
+Administrators should be able to record payments made by students.
+School Genie - School Management Software
+schoolgenie.in
+Payment form
+Field
+	Type
+	Required
+	Student
+	Searchable dropdown
+	Yes
+	Student ID
+	Automatically populated
+	Yes
+	Class
+	Automatically populated
+	Yes
+	Academic Session
+	Dropdown
+	Yes
+	Term
+	Dropdown
+	Yes
+	Total Fee
+	Automatically populated
+	Yes
+	Previous Payment
+	Automatically calculated
+	Yes
+	Outstanding Balance
+	Automatically calculated
+	Yes
+	Amount Paid
+	Currency input
+	Yes
+	Payment Date
+	Date picker
+	Yes
+	Payment Method
+	Dropdown
+	Yes
+	Transaction Reference
+	Text
+	Conditional
+	Notes
+	Text
+	No
+	Supported payment methods
+* Cash.
+* Bank Transfer.
+* POS.
+* Cheque.
+* Other.
+The application will record payments received externally. It will not process actual online payments in the MVP.
+Payment process
+Select Student
+Search by name or student ID
+Retrieve Fee Information
+Class, session, term and balance
+Enter Payment Details
+Amount, date and payment method
+Validate and Record Payment
+Save transaction to Supabase
+Update Outstanding Balance
+Generate Printable Receipt
+Payment example
+Payment calculation example
+Interactive example of how AcademyHub calculates balances.
+Total school fee (₦)
+Previous payments (₦)
+New payment (₦)
+Total fee
+₦65,000
+Total paid
+₦35,000
+Outstanding balance
+₦30,000
+Partially Paid
+Business rules
+* Payment amount must be greater than zero.
+* Payment amount cannot exceed the outstanding balance in the MVP.
+* Payment date cannot be in the future.
+* A valid student must be selected.
+* A payment method must be selected.
+* Each payment must have a unique receipt number.
+* A student can make multiple instalment payments.
+* Payments must be linked to the correct academic session and term.
+* Duplicate submissions must be prevented.
+* Payment records should not be silently modified or deleted.
+Acceptance criteria
+* Valid payments are saved successfully.
+* Outstanding balances update automatically.
+* Payment status updates automatically.
+* A unique receipt is generated for each successful payment.
+* Invalid payments are rejected with clear messages.
+8.7 Outstanding Balance Management
+Description
+The system should automatically calculate and display students who have not completed their school fee payments.
+School Admission Management System & Enrollment Software | Padasalai
+padasalai.app
+Balance calculation
+Outstanding Balance = Total School Fee − Total Amount Paid
+Payment status rules
+Fully Paid
+Paid
+Outstanding balance equals zero.
+Partially Paid
+Partial
+Some payment has been made, but a balance remains.
+Not Paid
+Unpaid
+No payment has been recorded against the fee obligation.
+Outstanding balances table
+Student
+	Class
+	Total Fee
+	Paid
+	Balance
+	John Musa
+	JSS 1
+	₦65,000
+	₦40,000
+	₦25,000
+	Esther James
+	JSS 2
+	₦70,000
+	₦20,000
+	₦50,000
+	David Peter
+	SSS 1
+	₦85,000
+	₦0
+	₦85,000
+	Mary Joseph
+	Primary 1
+	₦45,000
+	₦30,000
+	₦15,000
+	Features
+* View all outstanding balances.
+* Filter by class.
+* Filter by academic session.
+* Filter by term.
+* Search by student name or ID.
+* Sort by highest outstanding balance.
+* View individual payment history.
+* Display total outstanding fees.
+Acceptance criteria
+* Outstanding balances are calculated automatically.
+* Fully paid students are excluded from the outstanding balance list.
+* Filters return accurate results.
+* Outstanding balances update after new payments.
+8.8 Receipt Generation
+Description
+The application must generate a professional, printable receipt for every successfully recorded payment.
+14 Free School Fee Receipt Templates (Word | PDF)
+Receipt information
+Every receipt should contain:
+* School logo.
+* School name.
+* School address.
+* School contact information.
+* Receipt number.
+* Payment date.
+* Student name.
+* Student ID.
+* Class.
+* Academic session.
+* Term.
+* Total school fee.
+* Amount paid.
+* Previous payment.
+* Outstanding balance after payment.
+* Payment method.
+* Transaction reference, where applicable.
+* Name of administrator who recorded the payment.
+Sample receipt
+BRIGHT FUTURE ACADEMY
+Ibadan, Oyo State, NigeriaSchool Fee Payment Receipt
+Receipt No.
+ACH-RCP-000125
+Date
+15 December 2026
+Student Name
+Daniel Adeyemi
+Student ID
+ACH-2026-0025
+Class
+JSS 1
+Session
+2026/2027
+Term
+First Term
+Total School Fee₦65,000
+Previous Payments₦20,000
+Amount Paid
+₦15,000
+Outstanding Balance
+₦30,000
+Payment MethodBank Transfer
+Thank you for your payment.Generated by AcademyHub
+Illustrative receipt design.
+Receipt number format
+ACH-RCP-000001
+Each receipt number must be unique and automatically generated.
+Receipt features
+* Generate receipt immediately after payment.
+* Preview receipt before printing.
+* Print receipt using the browser's print function.
+* Reprint previous receipts.
+* Display school branding.
+* Support standard A4 printing.
+* Allow users to save as PDF through the browser's print dialog.
+Business rules
+* Receipts can only be generated for successful payment records.
+* Every receipt must have a unique receipt number.
+* Historical receipts must retain the original payment information.
+* Receipt printing must exclude navigation menus, buttons, and dashboard elements.
+Acceptance criteria
+* A receipt is generated for every recorded payment.
+* Receipt details match the stored transaction.
+* The receipt can be printed clearly.
+* Previous receipts can be retrieved and reprinted.
+8.9 Payment History
+Description
+Administrators should be able to view all previously recorded payments.
+Modern Fintech Dashboard UI Design by MD Shihab on Dribbble
+dribbble.com
+Payment history table
+Receipt No.
+	Student
+	Date
+	Amount
+	Method
+	ACH-001
+	Daniel Adeyemi
+	15/12/2026
+	₦15,000
+	Transfer
+	ACH-002
+	Mary Okafor
+	15/12/2026
+	₦30,000
+	Cash
+	ACH-003
+	Samuel Bello
+	14/12/2026
+	₦25,000
+	POS
+	Features
+* View all payments.
+* Search by student name.
+* Search by receipt number.
+* Filter by payment method.
+* Filter by date range.
+* Filter by class.
+* Filter by academic session.
+* View payment details.
+* Reprint receipts.
+* Sort by date or amount.
+Acceptance criteria
+* All recorded payments are displayed.
+* Search and filters work correctly.
+* Each transaction links to the correct student.
+* Administrators can retrieve and reprint receipts.
+8.10 Academic Session and Term Management
+Description
+The application should organise student fees and payments according to academic sessions and terms.
+Example academic sessions
+* 2025/2026
+* 2026/2027
+* 2027/2028
+Terms
+* First Term.
+* Second Term.
+* Third Term.
+For training institutes, the application may use a custom training period instead of traditional school terms.
+Features
+* Create academic sessions.
+* Set an active academic session.
+* Create or select terms.
+* View historical records.
+* Filter financial reports by session and term.
+Business rules
+* Previous session records must remain accessible.
+* Starting a new session must not erase old payment records.
+* Payments must be associated with the correct session and term.
+8.11 School Settings
+Description
+Administrators should be able to customise the institution's information.
+info.edusuite.asia
+Settings fields
+* School or institute name.
+* School logo.
+* School address.
+* Phone number.
+* Email address.
+* Currency.
+* Administrator name.
+Features
+* Update school information.
+* Upload or replace school logo.
+* Save school settings.
+* Automatically display school information on receipts.
+Acceptance criteria
+* School settings can be updated.
+* Changes are saved to Supabase.
+* Receipts display the configured school information.
+* Existing historical receipt information remains preserved where applicable.
+9. User Interface and Design Requirements
+9.1 Design Direction
+AcademyHub should have a modern, professional, clean, and welcoming interface.
+The application should feel like a real commercial school management product rather than a basic student project.
+Design characteristics
+* Clean and modern dashboard.
+* Consistent spacing.
+* Rounded cards and buttons.
+* Clear typography.
+* Professional icons.
+* Minimal visual clutter.
+* Readable financial figures.
+* Accessible colour contrast.
+* Simple navigation.
+* Consistent forms and tables.
+* Responsive layouts.
+9.2 Brand Identity
+AcademyHub
+School Fee Management System
+Recommended colour palette
+Primary Blue
+#174B87
+Secondary Blue
+#2563EB
+Success Green
+#16A34A
+Warning Amber
+#D97706
+Error Red
+#DC2626
+Background
+#F5F7FB
+Typography
+Recommended fonts:
+* Inter.
+* Poppins.
+* Plus Jakarta Sans.
+Use a consistent font family throughout the application.
+Button styles
+* Primary action: Blue.
+* Success action: Green.
+* Delete action: Red.
+* Secondary action: Neutral grey or outlined.
+* Print receipt: Clearly visible print icon.
+9.3 Desktop Layout
+School Management System - Admin's Dashboard by Udit Mahajan on Dribbble
+dribbble.com
+The desktop layout should include:
+* Left sidebar navigation.
+* Top navigation bar.
+* Main content area.
+* Dashboard summary cards.
+* Recent transactions.
+* Administrator profile menu.
+* Quick action buttons.
+Sidebar navigation
+AcademyHub
+Dashboard
+Students
+Classes
+Fee Structure
+Record Payment
+Payment History
+Outstanding Balances
+Academic Sessions
+School Settings
+Log Out
+9.4 Mobile Responsive Design
+Since many Nigerian users will access AcademyHub using their mobile phones, mobile responsiveness is a core requirement.
+SchoolOS - All in One School Management Software | Attendance, Fees, Homework & More
+Digital Payments Platform Nigeria: Accept & Transfer Money
+Best Fees Management System for Schools & Colleges in India
+14
+Mobile requirements
+* Mobile-first responsive layout.
+* Collapsible navigation menu.
+* Touch-friendly buttons.
+* Readable text without zooming.
+* Responsive forms.
+* Mobile-friendly student cards.
+* Responsive tables or horizontally scrollable tables.
+* Properly sized input fields.
+* No unwanted horizontal page scrolling.
+* Fast loading on slower internet connections.
+* Easy access to the record payment function.
+* Clear receipt preview and printing options.
+Supported screen sizes
+Device
+	Target width
+	Small mobile
+	320–374px
+	Standard mobile
+	375–480px
+	Tablet
+	768–1024px
+	Laptop
+	1024–1440px
+	Desktop
+	1440px and above
+	Mobile navigation
+The mobile interface should use a collapsible menu or navigation drawer instead of displaying the full desktop sidebar.
+10. Application Pages
+Page
+	Purpose
+	Priority
+	Login
+	Administrator authentication
+	Must Have
+	Dashboard
+	Financial and student overview
+	Must Have
+	Students
+	View and manage students
+	Must Have
+	Add Student
+	Register new students
+	Must Have
+	Student Profile
+	View student details and payments
+	Must Have
+	Edit Student
+	Update student information
+	Must Have
+	Classes
+	Manage classes
+	Must Have
+	Fee Structure
+	Configure school fees
+	Must Have
+	Record Payment
+	Register a payment
+	Must Have
+	Payment History
+	View previous transactions
+	Must Have
+	Receipt Preview
+	View and print receipts
+	Must Have
+	Outstanding Balances
+	Track unpaid fees
+	Must Have
+	Academic Sessions
+	Manage academic periods
+	Must Have
+	School Settings
+	Configure institution details
+	Must Have
+	Reports
+	Advanced financial reporting
+	Future
+	11. Technical Architecture
+11.1 Technology Stack
+Component
+	Technology
+	Development Platform
+	Google AI Studio
+	Frontend
+	React
+	Programming Language
+	TypeScript
+	Styling
+	Tailwind CSS
+	Backend
+	Supabase
+	Database
+	PostgreSQL
+	Authentication
+	Supabase Auth
+	Database Integration
+	Supabase JavaScript SDK
+	File Storage
+	Supabase Storage (school logo)
+	Receipt Printing
+	Browser Print API
+	Icons
+	Lucide React
+	Version Control
+	Git and GitHub
+	Deployment
+	Vercel / Netlify / Google AI Studio
+	Documentation
+	Markdown README
+	11.2 System Architecture
+School Administrator
+Mobile, Tablet or Desktop
+AcademyHub Frontend
+React · TypeScript · Tailwind CSS
+Supabase Backend
+Authentication · Database API · Storage
+PostgreSQL Database
+Students · Classes · Fees · Payments · Receipts
+Google AI Studio will be used to generate and develop the application, while Supabase will provide the persistent backend services.
+12. Database Design
+The application must use relational database tables rather than storing all records in a single table.
+12.1 Database Tables
+The recommended database structure contains the following tables:
+Table
+	Purpose
+	profiles
+	Administrator profile information
+	students
+	Student records
+	classes
+	School classes or training groups
+	academic_sessions
+	Academic year records
+	terms
+	Academic terms
+	fee_structures
+	Expected fees by class and period
+	student_fees
+	Individual student fee obligations
+	payments
+	Payment transactions
+	school_settings
+	Institution information
+	Receipts can be generated directly from payment records using a unique receipt number, so a separate receipts table is not required for the MVP.
+12.2 Entity Relationship Diagram
+Conceptual database relationships. Foreign keys should enforce the relevant relationships.
+Key relationships
+* One class can have many students.
+* One academic session can have many terms.
+* One class can have multiple fee structures across different periods.
+* One student can have multiple fee obligations across academic periods.
+* One student fee obligation can have multiple payments.
+* One administrator can record multiple payments.
+12.3 Database Schema
+Table 1: profiles
+Column
+	Data Type
+	Description
+	id
+	UUID
+	Primary key, linked to Auth user
+	full_name
+	Text
+	Administrator name
+	email
+	Text
+	Email address
+	role
+	Text
+	Administrator role
+	created_at
+	Timestamp
+	Creation date
+	Table 2: students
+Column
+	Data Type
+	Description
+	id
+	UUID
+	Primary key
+	student_code
+	Text
+	Unique student ID
+	first_name
+	Text
+	First name
+	last_name
+	Text
+	Last name
+	class_id
+	UUID
+	Foreign key
+	guardian_name
+	Text
+	Guardian's name
+	phone
+	Text
+	Contact number
+	email
+	Text
+	Optional email
+	status
+	Text
+	Active or inactive
+	created_at
+	Timestamp
+	Creation date
+	updated_at
+	Timestamp
+	Last update
+	Table 3: classes
+Column
+	Data Type
+	Description
+	id
+	UUID
+	Primary key
+	name
+	Text
+	Class name
+	description
+	Text
+	Optional description
+	status
+	Text
+	Active or inactive
+	created_at
+	Timestamp
+	Creation date
+	Table 4: academic_sessions
+Column
+	Data Type
+	Description
+	id
+	UUID
+	Primary key
+	name
+	Text
+	Example: 2026/2027
+	start_date
+	Date
+	Session start
+	end_date
+	Date
+	Session end
+	is_active
+	Boolean
+	Current session
+	created_at
+	Timestamp
+	Creation date
+	Table 5: terms
+Column
+	Data Type
+	Description
+	id
+	UUID
+	Primary key
+	session_id
+	UUID
+	Foreign key
+	name
+	Text
+	Term name
+	start_date
+	Date
+	Start date
+	end_date
+	Date
+	End date
+	created_at
+	Timestamp
+	Creation date
+	Table 6: fee_structures
+Column
+	Data Type
+	Description
+	id
+	UUID
+	Primary key
+	class_id
+	UUID
+	Foreign key
+	session_id
+	UUID
+	Foreign key
+	term_id
+	UUID
+	Foreign key
+	amount
+	Numeric(12,2)
+	Expected fee
+	description
+	Text
+	Fee description
+	created_at
+	Timestamp
+	Creation date
+	Table 7: student_fees
+This table stores the actual fee assigned to each student for a particular academic period. It prevents future fee structure changes from altering historical obligations.
+Column
+	Data Type
+	Description
+	id
+	UUID
+	Primary key
+	student_id
+	UUID
+	Foreign key
+	fee_structure_id
+	UUID
+	Foreign key
+	session_id
+	UUID
+	Foreign key
+	term_id
+	UUID
+	Foreign key
+	amount_due
+	Numeric(12,2)
+	Assigned fee
+	created_at
+	Timestamp
+	Creation date
+	Table 8: payments
+Column
+	Data Type
+	Description
+	id
+	UUID
+	Primary key
+	student_fee_id
+	UUID
+	Foreign key
+	receipt_number
+	Text
+	Unique receipt number
+	amount_paid
+	Numeric(12,2)
+	Payment amount
+	payment_date
+	Date
+	Payment date
+	payment_method
+	Text
+	Payment method
+	transaction_reference
+	Text
+	Optional reference
+	notes
+	Text
+	Optional notes
+	recorded_by
+	UUID
+	Administrator ID
+	balance_after_payment
+	Numeric(12,2)
+	Receipt balance snapshot
+	created_at
+	Timestamp
+	Creation timestamp
+	Table 9: school_settings
+Column
+	Data Type
+	Description
+	id
+	UUID
+	Primary key
+	school_name
+	Text
+	Institution name
+	school_address
+	Text
+	Institution address
+	school_phone
+	Text
+	Contact number
+	school_email
+	Text
+	Contact email
+	logo_url
+	Text
+	Logo location
+	currency
+	Text
+	NGN
+	updated_at
+	Timestamp
+	Last update
+	13. Business Logic and Calculations
+13.1 Total Amount Paid
+Total Amount Paid = Sum of all valid payments for a student's fee obligation.
+Example:
+Payment
+	Amount
+	First payment
+	₦20,000
+	Second payment
+	₦15,000
+	Third payment
+	₦10,000
+	Total paid
+	₦45,000
+	13.2 Outstanding Balance
+
+
+
+Example:
+
+
+
+Outstanding balance: ₦20,000
+13.3 Payment Status
+Condition
+	Status
+	Total paid = 0
+	Unpaid
+	Total paid > 0 and < total fee
+	Partially Paid
+	Total paid = total fee
+	Fully Paid
+	13.4 Dashboard Calculations
+Total Students
+Count of active student records.
+Total Expected Fees
+Sum of assigned student fee obligations for the selected academic period.
+Total Collected
+Sum of recorded payments for the selected academic period.
+Total Outstanding
+Total Expected Fees − Total Collected.
+Collection Rate
+
+
+
+Example collection performance
+Illustrative financial overview
+75%
+Collected
+₦7,500,000
+Outstanding
+₦2,500,000
+Total expected
+₦10,000,000
+All financial calculations must be based on database records rather than hardcoded values. The collection rate should display zero or an appropriate empty state when no fees have been assigned.
+14. Input Validation Requirements
+The application must validate all user inputs before saving records.
+Field
+	Validation
+	First Name
+	Required; cannot be empty
+	Last Name
+	Required; cannot be empty
+	Student ID
+	Automatically generated and unique
+	Class
+	Must be an existing class
+	Email
+	Valid format when provided
+	Phone Number
+	Valid telephone format when provided
+	School Fee
+	Must be greater than zero
+	Payment Amount
+	Must be greater than zero
+	Payment Amount
+	Must not exceed outstanding balance
+	Payment Date
+	Required; cannot be in the future
+	Payment Method
+	Required; valid option
+	Receipt Number
+	Automatically generated and unique
+	Academic Session
+	Required
+	Term
+	Must belong to selected session
+	Validation messages
+Examples:
+* "Student first name is required."
+* "Please select a class."
+* "Payment amount must be greater than zero."
+* "Payment exceeds the outstanding balance."
+* "Please select a valid payment date."
+* "This student ID already exists."
+* "Payment recorded successfully."
+* "Unable to save payment. Please try again."
+Validation should occur both in the interface and at the database/backend level.
+15. Non-Functional Requirements
+15.1 Performance
+* Dashboard should load within approximately three seconds under normal network conditions.
+* Forms should respond promptly.
+* Database queries should be efficient.
+* Large student lists should support pagination.
+* Avoid unnecessary data fetching.
+15.2 Usability
+* Simple and intuitive navigation.
+* Clear labels and instructions.
+* Consistent interface design.
+* Helpful error messages.
+* Confirmation messages after successful actions.
+* Loading indicators during database operations.
+* Empty states when no records exist.
+15.3 Data Security and Privacy
+* Require administrator authentication.
+* Protect student and payment records from unauthorised access.
+* Use Supabase's access controls for database records.
+* Keep privileged backend credentials out of the frontend.
+* Do not store passwords in application tables.
+* Restrict access to student information.
+* Preserve financial transaction history.
+* Avoid exposing student records through public pages.
+15.4 Reliability
+* Prevent duplicate payment submissions.
+* Prevent negative payment amounts.
+* Preserve existing records after page refresh.
+* Handle database connection failures gracefully.
+* Ensure payment recording and balance validation occur consistently.
+* Avoid partial or incomplete transactions.
+15.5 Accessibility
+* Clear text contrast.
+* Readable font sizes.
+* Keyboard-accessible forms.
+* Descriptive button labels.
+* Visible focus indicators.
+* Status indicators that use text as well as colour.
+15.6 Maintainability
+* Modular components.
+* Reusable forms and tables.
+* Organised project folders.
+* Clear variable and function names.
+* Documented database relationships.
+* Environment-based configuration.
+* Comprehensive README.
+16. Recommended Project Folder Structure
+AcademyHub/
+│
+├── public/
+│   ├── logo.svg
+│   └── favicon.ico
+│
+├── src/
+│   ├── assets/
+│   │
+│   ├── components/
+│   │   ├── Sidebar.tsx
+│   │   ├── Navbar.tsx
+│   │   ├── StatCard.tsx
+│   │   ├── StudentForm.tsx
+│   │   ├── PaymentForm.tsx
+│   │   ├── Receipt.tsx
+│   │   ├── DataTable.tsx
+│   │   ├── Modal.tsx
+│   │   └── ProtectedRoute.tsx
+│   │
+│   ├── pages/
+│   │   ├── Login.tsx
+│   │   ├── Dashboard.tsx
+│   │   ├── Students.tsx
+│   │   ├── StudentDetails.tsx
+│   │   ├── Classes.tsx
+│   │   ├── FeeStructure.tsx
+│   │   ├── RecordPayment.tsx
+│   │   ├── PaymentHistory.tsx
+│   │   ├── OutstandingBalances.tsx
+│   │   ├── ReceiptPreview.tsx
+│   │   ├── AcademicSessions.tsx
+│   │   └── SchoolSettings.tsx
+│   │
+│   ├── services/
+│   │   ├── studentService.ts
+│   │   ├── classService.ts
+│   │   ├── paymentService.ts
+│   │   ├── feeService.ts
+│   │   └── receiptService.ts
+│   │
+│   ├── hooks/
+│   ├── context/
+│   ├── types/
+│   ├── utils/
+│   │   ├── currency.ts
+│   │   ├── validation.ts
+│   │   └── date.ts
+│   │
+│   ├── lib/
+│   │   └── supabase.ts
+│   │
+│   ├── App.tsx
+│   ├── main.tsx
+│   └── index.css
+│
+├── supabase/
+│   └── migrations/
+│
+├── .env.example
+├── .gitignore
+├── package.json
+├── README.md
+└── vite.config.ts
+17. User Journey
+Journey 1: Registering a Student
+1. Administrator logs in.
+2. Administrator opens the dashboard.
+3. Administrator selects Students.
+4. Administrator clicks Add Student.
+5. Administrator enters student information.
+6. Administrator selects a class.
+7. Administrator submits the form.
+8. The system validates the information.
+9. The student record is saved.
+10. A unique student ID is generated.
+11. A success message is displayed.
+12. The appropriate fee obligation is assigned for the selected academic period.
+Journey 2: Recording a Payment
+1. Administrator selects Record Payment.
+2. Administrator searches for the student.
+3. The system retrieves the student's fee information.
+4. Administrator enters the payment amount.
+5. Administrator selects the payment method.
+6. Administrator enters the payment date.
+7. The system validates the transaction.
+8. Administrator confirms the payment.
+9. Payment is saved to Supabase.
+10. Outstanding balance is updated.
+11. A receipt is generated.
+12. Administrator can print the receipt.
+Journey 3: Checking Outstanding Fees
+1. Administrator opens Outstanding Balances.
+2. Administrator selects an academic session.
+3. Administrator selects a term.
+4. Administrator optionally filters by class.
+5. The system displays students with outstanding fees.
+6. Administrator selects a student.
+7. The system displays the student's payment history and balance.
+18. Development Roadmap
+The application should be developed in phases using Google AI Studio. Each phase should be completed and tested before proceeding to the next.
+01
+Phase 1
+Project Foundation
+Set up React, TypeScript, Tailwind CSS, application routing, branding, and responsive layouts.
+02
+Phase 2
+Supabase Integration
+Connect Supabase, create relational tables, establish database relationships, and configure persistent data storage.
+03
+Phase 3
+Authentication
+Implement administrator login, logout, protected pages, and session management.
+04
+Phase 4
+Dashboard
+Build dashboard cards, financial summaries, recent payments, and quick actions using real database data.
+05
+Phase 5
+Student Management
+Implement student registration, viewing, editing, deletion or archiving, search, and filtering.
+06
+Phase 6
+Class and Academic Management
+Implement class management, academic sessions, terms, and student class assignments.
+07
+Phase 7
+School Fee Configuration
+Create fee structures and assign student fee obligations by class and academic period.
+08
+Phase 8
+Payment Recording
+Record full and partial payments, validate amounts, and update outstanding balances.
+09
+Phase 9
+Receipt Generation
+Generate unique receipt numbers, receipt previews, and printable receipts.
+10
+Phase 10
+Payment History and Balances
+Implement payment history, outstanding balance lists, search, and filters.
+11
+Phase 11
+School Settings
+Implement school branding, contact information, and receipt customisation.
+12
+Phase 12
+Testing and Refinement
+Test all functionality, validation, financial calculations, mobile responsiveness, and error handling.
+13
+Phase 13
+Deployment and Documentation
+Deploy the application publicly, complete the README, and verify the production application.
+19. Testing Requirements
+19.1 Functional Testing
+Test Case
+	Expected Result
+	Administrator login
+	Dashboard opens
+	Incorrect login
+	Error message displayed
+	Add student
+	Student saved
+	Edit student
+	Information updated
+	Delete eligible student
+	Record removed after confirmation
+	Add class
+	Class saved
+	Set school fee
+	Fee structure saved
+	Record full payment
+	Balance becomes zero
+	Record partial payment
+	Balance reduces correctly
+	Enter negative payment
+	Payment rejected
+	Enter excessive payment
+	Payment rejected
+	Generate receipt
+	Unique receipt displayed
+	Print receipt
+	Clean printable receipt
+	Search student
+	Matching records displayed
+	Filter by class
+	Correct students displayed
+	Logout
+	Session ends
+	19.2 Financial Calculation Testing
+Example test scenario
+Student fee obligation: ₦65,000
+First payment
+₦20,000
+Expected balance: ₦45,000
+Second payment
+₦15,000
+Expected balance: ₦30,000
+Third payment
+₦30,000
+Expected balance: ₦0
+Fully Paid
+Additional financial tests should cover:
+* Multiple instalment payments.
+* Zero payment amount.
+* Negative payment amount.
+* Duplicate payment submission.
+* Payment exceeding balance.
+* Multiple academic sessions.
+* Fee changes without altering historical receipts.
+* Simultaneous payment submissions against the same balance.
+19.3 Responsive Testing
+Test the application on:
+* Android phones.
+* iPhones.
+* Tablets.
+* Laptops.
+* Desktop computers.
+Test using:
+* Google Chrome.
+* Microsoft Edge.
+* Mozilla Firefox.
+* Safari.
+20. Deployment Requirements
+The completed application must have a publicly accessible URL.
+Recommended deployment platforms
+How to Use Vercel - Getting Started Guide (2026) | Delv
+Vercel
+Recommended for deploying the React application.
+vercel.com
+Netlify Logo Png | Netlify Logo Vector | Netlify: The Web's Deployment Backbone | Infinite Scalability | Modern Jamstack Architecture - freepng
+Netlify
+Alternative platform for hosting the frontend.
+netlify.com
+File:Google AI Studio icon (May 2026).svg - Wikimedia Commons
+Google AI Studio
+Development platform and application preview.
+aistudio.google.com
+Deployment checklist
+* Supabase project created.
+* Database tables created.
+* Database relationships configured.
+* Administrator account created.
+* Environment variables configured.
+* Application tested.
+* Production build completed.
+* Public application URL available.
+* Authentication tested on deployed application.
+* Payment recording tested.
+* Receipt printing tested.
+* Mobile responsiveness verified.
+The publicly accessible link should lead to the application login page, not expose private student records.
+21. README Requirements
+The project must include a comprehensive README.md file.
+The README should contain:
+AcademyHub
+Project Description
+Explain what AcademyHub does and the problem it solves.
+Target Audience
+* Private schools.
+* Tutorial centres.
+* Training institutes.
+* School administrators.
+* Bursars.
+Features
+* Student management.
+* Class management.
+* School fee configuration.
+* Payment recording.
+* Outstanding balance calculation.
+* Printable receipts.
+* Financial dashboard.
+* Payment history.
+Technology Stack
+* Google AI Studio.
+* React.
+* TypeScript.
+* Tailwind CSS.
+* Supabase.
+* PostgreSQL.
+Installation Instructions
+Explain how to:
+1. Clone the GitHub repository.
+2. Install project dependencies.
+3. Create a Supabase project.
+4. Configure the database.
+5. Configure environment variables.
+6. Start the application locally.
+Environment Variables
+VITE_SUPABASE_URL=your_supabase_url
+VITE_SUPABASE_ANON_KEY=your_supabase_anon_key
+Usage Instructions
+Explain how to:
+* Log in.
+* Configure school settings.
+* Create a class.
+* Create an academic session.
+* Set school fees.
+* Register students.
+* Record payments.
+* Generate receipts.
+* View outstanding balances.
+Live Demo
+Include the publicly deployed application URL.
+Screenshots
+Include screenshots of the main application pages.
+Author
+Include the developer's name and GitHub profile.
+22. Success Metrics
+AcademyHub will be considered successful if it achieves the following:
+Metric
+	Target
+	Student registration
+	Under 1 minute
+	Payment recording
+	Under 1 minute
+	Receipt generation
+	Immediately after successful payment
+	Balance calculation
+	Automatic and accurate
+	Payment history retrieval
+	Under 10 seconds
+	Mobile usability
+	All core functions accessible
+	Financial accuracy
+	All calculation tests pass
+	Data persistence
+	Records retained after refresh
+	Public deployment
+	Working accessible URL
+	CRUD functionality
+	Complete for student records
+	23. MVP Acceptance Checklist
+Project completion tracker
+0 / 29
+Core application
+Administrator login and logout
+Responsive dashboard
+Protected application pages
+School settings
+Student and class management
+Add students
+View students
+Edit students
+Delete or archive eligible students
+Create and manage classes
+Search and filter students
+Financial management
+Configure school fees
+Assign student fee obligations
+Record full payments
+Record partial payments
+Calculate outstanding balances
+Display payment status
+View payment history
+Receipt management
+Generate unique receipt numbers
+Preview receipts
+Print receipts
+Reprint previous receipts
+Technical requirements
+Google AI Studio development
+Supabase relational database
+Student CRUD functionality
+Input validation
+Mobile responsive design
+Consistent colours and fonts
+Public deployment
+README documentation
+24. Economic Value of AcademyHub
+AcademyHub should provide measurable value to educational institutions.
+Existing Challenge
+	AcademyHub Solution
+	Business Benefit
+	Manual fee calculation
+	Automatic balance calculation
+	Reduces errors
+	Paper payment records
+	Digital database
+	Reduces record loss
+	Handwritten receipts
+	Printable digital receipts
+	Saves time
+	Untracked outstanding fees
+	Outstanding balance dashboard
+	Improves fee collection
+	Difficult record retrieval
+	Search and filtering
+	Improves efficiency
+	Poor financial visibility
+	Financial dashboard
+	Better decision-making
+	Inconsistent receipts
+	Unique receipt numbers
+	Improves accountability
+	Multiple instalments
+	Payment history
+	Easier reconciliation
+	Potential business model
+AcademyHub could eventually be commercialised through:
+* Monthly subscription plans.
+* Annual school subscriptions.
+* One-time installation fees.
+* Custom branding services.
+* Premium reporting features.
+* Multi-branch management subscriptions.
+* Maintenance and support services.
+These monetisation features are not required for the initial MVP.
+25. Future Product Roadmap
+Version 1.0 — Core MVP
+* Student management.
+* Class management.
+* Fee configuration.
+* Payment recording.
+* Balance calculation.
+* Printable receipts.
+* Dashboard.
+* Authentication.
+Version 1.1 — Reporting
+* CSV export.
+* Excel export.
+* Monthly financial reports.
+* Class-based reports.
+* Collection performance charts.
+Version 2.0 — Online Payments
+* Paystack integration.
+* Online payment verification.
+* Automated payment recording.
+* Digital payment receipts.
+* Payment notifications.
+Version 3.0 — Parent Portal
+* Parent authentication.
+* Student fee viewing.
+* Payment history.
+* Receipt downloads.
+* Outstanding balance notifications.
+Version 4.0 — Multi-School Platform
+* Multiple institution accounts.
+* School-specific databases or isolated records.
+* Subscription management.
+* Multiple branches.
+* Role-based staff management.
+* Super administrator dashboard.
+26. Project Deliverables
+The completed AcademyHub project must include:
+1. A fully functional web application.
+2. Google AI Studio project.
+3. Supabase backend.
+4. Relational PostgreSQL database.
+5. Administrator authentication.
+6. Student CRUD operations.
+7. Class management.
+8. School fee configuration.
+9. Payment recording system.
+10. Automatic balance calculation.
+11. Printable receipt generation.
+12. Responsive mobile and desktop interface.
+13. Publicly accessible application URL.
+14. GitHub source code repository.
+15. Comprehensive README.
+16. Tested functionality.
+27. Final Product Requirement
+AcademyHub must be developed as a functional business application rather than a visual prototype.
+Every major button, form, navigation link, and dashboard statistic must work correctly.
+The application must use real Supabase database records instead of relying on hardcoded or temporary sample data.
+The system should be simple enough for a school administrator with basic computer knowledge to operate without extensive training.
+The goal is not to build something perfect. The goal is to build something functional, economically useful, easy to understand, and capable of solving real school fee management problems.
+28. Project Summary
+AcademyHub
+School Fee Payment & Receipt Management System
+Student Management
+Class Management
+Fee Configuration
+Payment Recording
+Receipt Generation
+Financial Dashboard
+Supabase Database
+Mobile Responsive Interface
+Development approach: Build AcademyHub in the 13 phases outlined above using Google AI Studio, with Supabase as the persistent backend.
