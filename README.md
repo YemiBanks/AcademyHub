@@ -163,6 +163,24 @@ AcademyHub uses **14 relational tables** managed across **9 ordered SQL migratio
 
 ---
 
+## Frontend Screens Preview
+
+Visual design previews of the main AcademyHub screens are stored in the [`screens/`](./screens/) folder:
+
+| Screen | Preview File | Description |
+| --- | --- | --- |
+| **Landing Page** | [`screens/01-landing-page.png`](./screens/01-landing-page.png) | Public overview, hero, interactive balance calculator, and core features |
+| **Sign In** | [`screens/02-login.png`](./screens/02-login.png) | Branded login page with RBAC and Supabase Auth protection |
+| **Dashboard** | [`screens/03-dashboard.png`](./screens/03-dashboard.png) | 8 KPI summary cards, 4-way filters, charts, and recent valid payments |
+| **Students** | [`screens/04-students.png`](./screens/04-students.png) | Searchable, filterable student directory with live balances and pagination |
+| **Fee Structures** | [`screens/05-fee-structures.png`](./screens/05-fee-structures.png) | Itemized class fees, assignment controls, and adjustments audit log |
+| **Payments** | [`screens/06-payments.png`](./screens/06-payments.png) | Payment totals, filters, payment history, and valid/reversed statuses |
+| **Receipts** | [`screens/07-receipts.png`](./screens/07-receipts.png) | Searchable receipt history with printable official receipt preview |
+| **Financial Reports** | [`screens/08-reports.png`](./screens/08-reports.png) | 7 report tabs, daily collection chart, summary table, CSV & PDF exports |
+| **School Settings** | [`screens/09-settings.png`](./screens/09-settings.png) | Logo upload, school profile, currency, receipt defaults, and staff roles |
+
+---
+
 ## Folder Structure
 
 ```text
@@ -170,6 +188,16 @@ academyhub/
 ├── public/
 │   ├── _redirects                      # Netlify / Cloudflare Pages SPA fallback
 │   └── assets/                         # Static public assets
+├── screens/                            # High-DPI frontend design previews (9 main screens)
+│   ├── 01-landing-page.png
+│   ├── 02-login.png
+│   ├── 03-dashboard.png
+│   ├── 04-students.png
+│   ├── 05-fee-structures.png
+│   ├── 06-payments.png
+│   ├── 07-receipts.png
+│   ├── 08-reports.png
+│   └── 09-settings.png
 ├── src/
 │   ├── components/
 │   │   ├── ui/index.tsx                # Shared design system primitives (buttons, cards, modals, toasts)
