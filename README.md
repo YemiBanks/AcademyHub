@@ -498,5 +498,9 @@ This quick guide walks school administrators through everyday setup and fee coll
 ## Author Information
 
 - **Author:** AcademyHub Project Team
-- **Contact:** [olayemibankole58@gmail.com](mailto:olayemibankole58@gmail.com)
+- **Contributors:**
+- **Olayemi Bankole (YemiBank)** - Lead Developer
+- **Hauwa Babayo** (BabayoHauwa)** - UI/UX Designer and Quality Assurance
+- **Contact1:** [olayemibankole58@gmail.com](mailto:olayemibankole58@gmail.com)
+- **Contact2** [hauwy.baby@gmail.com](mailto:hauwy.baby@gmail.com)
 - **Support & Setup Docs:** See [`SUPABASE_SETUP.md`](./SUPABASE_SETUP.md) and [`walkthrough.md`](./walkthrough.md)
